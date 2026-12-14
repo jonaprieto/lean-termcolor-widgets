@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.17 — 2026-12-14
+
+- Ship the standard Apache-2.0 license text so GitHub detects it.
+- Refresh termcolor-layout to v0.1.17 and termcolor to v1.1.9.
+
 ## 0.1.16 — 2026-11-20
 
 - Support Lean v4.36.0.
